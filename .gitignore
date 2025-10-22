@@ -1,0 +1,61 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+build/
+*.ipr
+*.iws
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*.bak
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Java build files
+target/
+bin/
+*.class
+
+# Gradle / Maven (if used in future)
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+mvnw
+mvnw.cmd
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# Database files
+*.db
+*.sqlite
+
+# Environment / secrets
+.env
+*.key
+*.pem
+*.jks
+
+# VS Code and other IDEs
+.vscode/
+*.launch
+
+# Test output
+/test-output/
+reports/
+
+# Exclude compiled JARs
+*.jar
+*.war
+*.ear
+
+# Exclude coverage and profiling data
+*.hprof
+*.jacoco.exec
+coverage/
